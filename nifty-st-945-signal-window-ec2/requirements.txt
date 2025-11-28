@@ -1,0 +1,5 @@
+boto3
+kiteconnect
+numpy
+pandas
+pytz
